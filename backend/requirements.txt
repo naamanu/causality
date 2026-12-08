@@ -1,16 +1,16 @@
-fastapi==0.165.0
+fastapi==0.165.2
 uvicorn[standard]==0.55.0
 pydantic==2.14.4
-anthropic==2.14.0
+anthropic==2.17.0
 # anthropic 0.30.1 passes `proxies=` to httpx, removed in httpx 0.28 — pin below it.
 httpx==0.29.0
-SQLAlchemy==2.1.9
+SQLAlchemy==2.1.10
 alembic==1.20.1
 psycopg[binary]==3.3.9
-clickhouse-connect==1.13.0
+clickhouse-connect==1.14.0
 redis==8.2.0
 celery==5.7.0
 PyJWT[crypto]==2.15.1
 itsdangerous==2.2.0
-opentelemetry-proto==1.45.2
+opentelemetry-proto==1.46.1
 protobuf==7.36.2
